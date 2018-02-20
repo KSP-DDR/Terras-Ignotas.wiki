@@ -1,0 +1,1 @@
+Gobek sits at the center of the star cluster observed by TIprojekt. It is a Black Hole with a mas of approximately 800,000 Solar Masses.
